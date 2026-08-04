@@ -11,7 +11,7 @@ owning a product the rest of the way to the browser. Eight years across the soft
 lifecycle, five of them in core engineering, starting in tier-3 enterprise support and
 moving into backend architecture and full-stack product work.
 
-Based in Oceanside, California. Currently open to software engineering roles.
+Based in San Diego, California. Currently open to software engineering roles.
 
 ## What I focus on
 

@@ -1,6 +1,6 @@
 # Yahya Rahimi
 
-**Software Engineer** &nbsp;·&nbsp; Backend systems, distributed services, and full-stack web
+**Software Engineer** · 7+ yrs · Backend systems in Java/Scala, full-stack TypeScript, AWS & DevOps
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-yahyarahimi.dev-6a040f?style=flat-square&logo=googlechrome&logoColor=white)](https://yahyarahimi.dev)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/themanfrommars)

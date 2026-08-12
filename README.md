@@ -29,4 +29,4 @@ Based in San Diego, California. Currently open to software engineering roles.
 | Data | PostgreSQL, MySQL, MongoDB, DynamoDB, Supabase |
 | Observability & testing | CloudWatch, Instana, New Relic, ScalaTest, Jest, Selenium |
 
-Most of my recent work lives in private and client repositories, so the clearest picture of what I build is at **[yahyarahimi.dev](https://yahyarahimi.dev)**.
+**[yahyarahimi.dev](https://yahyarahimi.dev)**.

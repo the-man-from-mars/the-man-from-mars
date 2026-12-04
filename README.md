@@ -6,15 +6,15 @@
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/themanfrommars)
 [![Email](https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:gyr.rahimi@gmail.com)
 
-Software Engineer with 7+ years building and operating production systems. Deep backend experience in Java and Scala (Spring Boot, Akka HTTP, Play Framework) building distributed microservices and REST APIs, plus end-to-end ownership of a multi-tenant SaaS platform across frontend, backend, data, and deployment. Reduced API latency 30%, cut deployment time 50%, and sustained 99.9% service availability. Fluent in AI-assisted development workflows without trading away production rigor.
+Software engineer with 7+ years of building and running production systems. Most of my career has been backend work at ServiceRocket in Kuala Lumpur: microservices and REST APIs in Scala (Akka HTTP, Play Framework) and Java for enterprise B2B applications.
 
-Based in San Diego, California. Currently open to software engineering roles.
+Based in Oceanside, California (San Diego County). Currently open to software engineering roles.
 
 ## What I focus on
 
 **Backend and distributed systems.** Microservices and secure REST APIs in Java and Scala with Akka HTTP and the Play Framework, for B2B applications serving thousands of active users. Performance work that cut request latency by 30% on enterprise data-sync operations, and production observability that held 99.9% availability.
 
-**Full-stack product development.** TypeScript across React, Next.js, and Astro. I lead development of Health Compass, a wellness assessment platform with a multi-section assessment flow, scoring engine, D3 results visualization, PDF export, and a multi-tenant SaaS architecture on Supabase and PostgreSQL.
+**Full-stack product development.** TypeScript across React, Next.js, and Astro. I built Health Compass, a bilingual health assessment that community health workers use every day: server-side scoring, D3 results, PDF export, Supabase with row-level security, and a separate subdomain for each partner organization.
 
 **Cloud infrastructure and delivery.** AWS provisioning, infrastructure as code with Terraform, and CI/CD through Jenkins and GitHub Actions that halved deployment times.
 
